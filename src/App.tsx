@@ -28,7 +28,13 @@ const skills = [
   },
 ]
 
-const workItems = [
+type WorkItem = {
+  id: string
+  title: string
+  technologies: string[]
+}
+
+const workItems: WorkItem[] = [
   {
     id: 'blood-project',
     title: 'City Blood Management System',
@@ -44,7 +50,7 @@ const workItems = [
     title: 'Competitive Programming',
     technologies: ['C++'],
   },
-] as const
+]
 
 const bloodFeatures = [
   'Blood bank inventory',
